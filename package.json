@@ -1,0 +1,24 @@
+{
+  "name": "generador-evaluaciones-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "API de cuentas (login) para el Generador de Evaluaciones. Elysia + Supabase.",
+  "scripts": {
+    "dev": "tsx watch scripts/dev.ts",
+    "start": "tsx scripts/dev.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "bcryptjs": "^2.4.3",
+    "elysia": "^1.1.24",
+    "jose": "^5.9.4"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.7.4",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2"
+  }
+}
